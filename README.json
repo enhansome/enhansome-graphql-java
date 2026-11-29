@@ -42,7 +42,7 @@
             "id": 96673192,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:55:59Z",
+            "last_commit": "2026-11-29T00:22:14Z",
             "open_issues": 10,
             "owner": "tailrocks",
             "repo": "graphql-java-datetime",
@@ -107,7 +107,7 @@
                 "open_issues": 3,
                 "owner": "graphql-java-kickstart",
                 "repo": "graphql-java-tools",
-                "stars": 824,
+                "stars": 823,
                 "topics": [
                   "graphql",
                   "graphql-java",
@@ -191,7 +191,7 @@
                 "id": 176287522,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-23T20:06:09Z",
+                "last_commit": "2026-11-28T16:49:56Z",
                 "open_issues": 1,
                 "owner": "graphql-java-generator",
                 "repo": "graphql-maven-plugin-project",
@@ -848,7 +848,7 @@
             "open_issues": 49,
             "owner": "Netflix",
             "repo": "dgs-framework",
-            "stars": 3396,
+            "stars": 3397,
             "topics": [
               "dgs",
               "graphql",
@@ -916,7 +916,7 @@
             "id": 161447804,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T11:39:34Z",
+            "last_commit": "2026-11-28T07:04:33Z",
             "open_issues": 26,
             "owner": "micronaut-projects",
             "repo": "micronaut-graphql",
@@ -1256,7 +1256,7 @@
             "id": 96673192,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T15:55:59Z",
+            "last_commit": "2026-11-29T00:22:14Z",
             "open_issues": 10,
             "owner": "tailrocks",
             "repo": "graphql-java-datetime",
@@ -1337,7 +1337,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T04:45:05.822Z",
+    "last_updated": "2026-11-29T03:46:09.002Z",
     "original_repository_info": {
       "archived": false,
       "description": "awesome list of graphql-java related projects",
